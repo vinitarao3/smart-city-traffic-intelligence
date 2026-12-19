@@ -1,0 +1,3 @@
+Event,Probability,Percentage
+P(Clear Weather | Congestion),0.2483098591549296,24.83
+P(High Temperature | Congestion),0.26295774647887327,26.3

@@ -1,0 +1,5 @@
+Measure,Result
+P(Congestion AND Clear Weather),0.036574
+P(Congestion) x P(Clear Weather),0.040917
+Absolute Difference,0.004343
+Conclusion,Not Independent in the observed data
