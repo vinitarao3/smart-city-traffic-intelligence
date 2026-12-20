@@ -1,0 +1,6 @@
+params.model_name,params.model_version,metrics.Accuracy,metrics.F1_Score,metrics.ROC_AUC,metrics.MAE,metrics.R2_Score,status
+Neural_Network,Regression_v3,,,,272.9508776288433,0.9474397759680946,FINISHED
+Random_Forest_Regressor,Regression_v2,,,,247.94600097510684,0.9491453132067666,FINISHED
+Linear_Regression,Regression_v1,,,,828.3434884937428,0.7203265443526093,FINISHED
+Random_Forest_Classifier,Classification_v2,0.9793658782083544,0.9186507936507936,0.9954679417779382,,,FINISHED
+Logistic_Regression,Classification_v1,0.9735782586814292,0.8968565815324165,0.9913743680922916,,,FINISHED

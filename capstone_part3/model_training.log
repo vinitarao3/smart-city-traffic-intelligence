@@ -36,3 +36,11 @@
 2026-12-20 14:48:14,346 - INFO - 883972093 - Neural network trained and saved
 2026-12-20 14:48:25,767 - INFO - 224491774 - Starting LIME explainability
 2026-12-20 14:48:27,659 - INFO - 224491774 - LIME explanation completed and saved
+2026-12-20 14:57:08,218 - ERROR - manager - No such comm target registered: jupyter.widget.control
+2026-12-20 14:57:08,239 - WARNING - base_comm - No such comm: eee9a844-fc66-4fdc-8438-01be3b5df9af
+2026-12-20 14:58:01,137 - INFO - 423349524 - MLflow tracking completed for Logistic_Regression
+2026-12-20 14:58:01,383 - INFO - 423349524 - MLflow tracking completed for Random_Forest_Classifier
+2026-12-20 14:58:01,540 - INFO - 423349524 - MLflow tracking completed for Linear_Regression
+2026-12-20 14:58:02,069 - INFO - 423349524 - MLflow tracking completed for Random_Forest_Regressor
+2026-12-20 14:58:02,220 - INFO - 423349524 - MLflow tracking completed for Neural_Network
+2026-12-20 14:58:02,244 - INFO - 423349524 - All five model experiments recorded
