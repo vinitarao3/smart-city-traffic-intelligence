@@ -115,3 +115,13 @@
 2026-12-20 13:07:21,657 - INFO - pipeline - Cleaned dataset saved successfully to C:\Users\vinit\OneDrive\Documents\GitHub\smart-city-traffic-intelligence\capstone_part2\cleaned_traffic.csv
 2026-12-20 13:07:21,658 - INFO - pipeline - Final cleaned dataset: 48187 rows and 9 columns
 2026-12-20 13:07:21,660 - INFO - pipeline - Traffic data pipeline completed successfully
+2026-12-20 13:20:14,538 - ERROR - manager - No such comm target registered: jupyter.widget.control
+2026-12-20 13:20:14,580 - WARNING - base_comm - No such comm: 95936ac8-fa33-40a9-ad8c-a39dcbef9f10
+2026-12-20 13:24:29,471 - INFO - 2288859250 - Dataset shape before feature engineering: 48187 rows and 9 columns
+2026-12-20 13:26:35,023 - INFO - 1735316437 - Time-based features created successfully
+2026-12-20 13:28:16,085 - INFO - 2167116311 - Dataset shape after feature engineering: 48187 rows and 35 columns
+2026-12-20 13:28:17,216 - INFO - 2167116311 - Featured dataset saved to C:\Users\vinit\OneDrive\Documents\GitHub\smart-city-traffic-intelligence\capstone_part2\featured_traffic.csv
+2026-12-20 13:30:44,380 - INFO - feature_engineering - Dataset shape before feature engineering: 48187 rows and 9 columns
+2026-12-20 13:30:44,392 - INFO - feature_engineering - Time-based features created successfully
+2026-12-20 13:30:44,488 - INFO - feature_engineering - Dataset shape after feature engineering: 48187 rows and 35 columns
+2026-12-20 13:30:45,457 - INFO - feature_engineering - Featured dataset saved to C:\Users\vinit\OneDrive\Documents\GitHub\smart-city-traffic-intelligence\capstone_part2\featured_traffic.csv
