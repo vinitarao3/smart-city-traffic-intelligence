@@ -1,0 +1,5 @@
+Day Type,Weather,Recommendation
+Weekday,Clear,"For a Weekday journey during Clear weather, consider travelling between 19:00 and 20:00. Predicted average traffic is 3344 vehicles."
+Weekend,Clear,"For a Weekend journey during Clear weather, consider travelling between 07:00 and 08:00. Predicted average traffic is 1638 vehicles."
+Weekday,Rain,"For a Weekday journey during Rain weather, consider travelling between 19:00 and 20:00. Predicted average traffic is 3350 vehicles."
+Weekend,Clouds,"For a Weekend journey during Clouds weather, consider travelling between 07:00 and 08:00. Predicted average traffic is 1512 vehicles."
