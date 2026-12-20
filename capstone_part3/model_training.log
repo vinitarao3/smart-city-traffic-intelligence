@@ -16,3 +16,23 @@
 2026-12-20 14:39:09,239 - INFO - 1599790557 - Silhouette score: 0.4349
 2026-12-20 14:39:17,670 - INFO - 1599790557 - K-Means clustering completed
 2026-12-20 14:39:27,219 - INFO - 1455477623 - Association rule mining completed: 50 rules
+2026-12-20 14:45:58,886 - ERROR - manager - No such comm target registered: jupyter.widget.control
+2026-12-20 14:45:58,899 - WARNING - base_comm - No such comm: a018a672-4227-4812-8a5d-3a4520c06f77
+2026-12-20 14:47:28,267 - INFO - 3929659759 - Dataset loaded: (48187, 35)
+2026-12-20 14:47:28,328 - INFO - 3929659759 - Training data: (40239, 24)
+2026-12-20 14:47:28,334 - INFO - 3929659759 - Testing data: (7948, 24)
+2026-12-20 14:47:28,405 - INFO - 3658097496 - Training Logistic_Regression
+2026-12-20 14:47:28,714 - INFO - 3658097496 - Logistic_Regression trained and saved
+2026-12-20 14:47:28,715 - INFO - 3658097496 - Training Random_Forest_Classifier
+2026-12-20 14:47:31,793 - INFO - 3658097496 - Random_Forest_Classifier trained and saved
+2026-12-20 14:47:31,833 - INFO - 3658097496 - Training Linear_Regression
+2026-12-20 14:47:31,960 - INFO - 3658097496 - Linear_Regression trained and saved
+2026-12-20 14:47:31,961 - INFO - 3658097496 - Training Random_Forest_Regressor
+2026-12-20 14:47:45,473 - INFO - 3658097496 - Random_Forest_Regressor trained and saved
+2026-12-20 14:47:45,492 - INFO - 3658097496 - Supervised learning completed successfully
+2026-12-20 14:47:54,364 - INFO - 1599790557 - Silhouette score: 0.4349
+2026-12-20 14:48:03,338 - INFO - 1599790557 - K-Means clustering completed
+2026-12-20 14:48:03,378 - INFO - 883972093 - Starting neural network training
+2026-12-20 14:48:14,346 - INFO - 883972093 - Neural network trained and saved
+2026-12-20 14:48:25,767 - INFO - 224491774 - Starting LIME explainability
+2026-12-20 14:48:27,659 - INFO - 224491774 - LIME explanation completed and saved
