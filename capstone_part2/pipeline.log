@@ -135,3 +135,11 @@
 2026-12-20 13:36:34,950 - INFO - visualizations - Figure saved successfully: C:\Users\vinit\OneDrive\Documents\GitHub\smart-city-traffic-intelligence\capstone_part2\weekday_weekend.png
 2026-12-20 13:36:35,874 - INFO - visualizations - Figure saved successfully: C:\Users\vinit\OneDrive\Documents\GitHub\smart-city-traffic-intelligence\capstone_part2\weather_traffic.png
 2026-12-20 13:36:35,875 - INFO - visualizations - All three visualisations completed
+2026-12-20 13:42:35,201 - INFO - app - Command invoked: ['peak']
+2026-12-20 13:42:35,672 - INFO - app - Command executed successfully
+2026-12-20 13:43:06,640 - INFO - app - Command invoked: ['compare']
+2026-12-20 13:43:07,273 - INFO - app - Command executed successfully
+2026-12-20 13:43:24,003 - INFO - app - Command invoked: ['date', '2017-01-01']
+2026-12-20 13:43:24,434 - INFO - app - Command executed successfully
+2026-12-20 13:43:39,767 - INFO - app - Command invoked: ['date', 'invalid']
+2026-12-20 13:43:40,212 - ERROR - app - Application error: time data 'invalid' does not match format '%Y-%m-%d'
