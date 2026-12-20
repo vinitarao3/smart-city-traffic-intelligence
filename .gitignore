@@ -223,3 +223,4 @@ __marimo__/
 .streamlit/secrets.toml
 
 !capstone_part2/pipeline.log
+!capstone_part3/model_training.log

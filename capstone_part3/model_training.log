@@ -1,0 +1,12 @@
+2026-12-20 13:52:21,837 - INFO - 3929659759 - Dataset loaded: (48187, 35)
+2026-12-20 13:52:21,873 - INFO - 3929659759 - Training data: (40239, 24)
+2026-12-20 13:52:21,875 - INFO - 3929659759 - Testing data: (7948, 24)
+2026-12-20 13:53:46,471 - INFO - 3658097496 - Training Logistic_Regression
+2026-12-20 13:53:46,925 - INFO - 3658097496 - Logistic_Regression trained and saved
+2026-12-20 13:53:46,927 - INFO - 3658097496 - Training Random_Forest_Classifier
+2026-12-20 13:53:50,889 - INFO - 3658097496 - Random_Forest_Classifier trained and saved
+2026-12-20 13:53:50,980 - INFO - 3658097496 - Training Linear_Regression
+2026-12-20 13:53:51,288 - INFO - 3658097496 - Linear_Regression trained and saved
+2026-12-20 13:53:51,289 - INFO - 3658097496 - Training Random_Forest_Regressor
+2026-12-20 13:54:08,789 - INFO - 3658097496 - Random_Forest_Regressor trained and saved
+2026-12-20 13:54:08,832 - INFO - 3658097496 - Supervised learning completed successfully
