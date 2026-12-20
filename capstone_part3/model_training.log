@@ -10,3 +10,9 @@
 2026-12-20 13:53:51,289 - INFO - 3658097496 - Training Random_Forest_Regressor
 2026-12-20 13:54:08,789 - INFO - 3658097496 - Random_Forest_Regressor trained and saved
 2026-12-20 13:54:08,832 - INFO - 3658097496 - Supervised learning completed successfully
+2026-12-20 14:38:13,604 - INFO - 3929659759 - Dataset loaded: (48187, 35)
+2026-12-20 14:38:13,637 - INFO - 3929659759 - Training data: (40239, 24)
+2026-12-20 14:38:13,638 - INFO - 3929659759 - Testing data: (7948, 24)
+2026-12-20 14:39:09,239 - INFO - 1599790557 - Silhouette score: 0.4349
+2026-12-20 14:39:17,670 - INFO - 1599790557 - K-Means clustering completed
+2026-12-20 14:39:27,219 - INFO - 1455477623 - Association rule mining completed: 50 rules
