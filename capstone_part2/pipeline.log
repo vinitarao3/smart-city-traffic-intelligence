@@ -125,3 +125,13 @@
 2026-12-20 13:30:44,392 - INFO - feature_engineering - Time-based features created successfully
 2026-12-20 13:30:44,488 - INFO - feature_engineering - Dataset shape after feature engineering: 48187 rows and 35 columns
 2026-12-20 13:30:45,457 - INFO - feature_engineering - Featured dataset saved to C:\Users\vinit\OneDrive\Documents\GitHub\smart-city-traffic-intelligence\capstone_part2\featured_traffic.csv
+2026-12-20 13:34:50,903 - INFO - 4294588619 - Featured dataset loaded successfully
+2026-12-20 13:34:52,421 - INFO - 4294588619 - Figure saved successfully: C:\Users\vinit\OneDrive\Documents\GitHub\smart-city-traffic-intelligence\capstone_part2\hourly_traffic.png
+2026-12-20 13:34:53,534 - INFO - 4294588619 - Figure saved successfully: C:\Users\vinit\OneDrive\Documents\GitHub\smart-city-traffic-intelligence\capstone_part2\weekday_weekend.png
+2026-12-20 13:34:54,887 - INFO - 4294588619 - Figure saved successfully: C:\Users\vinit\OneDrive\Documents\GitHub\smart-city-traffic-intelligence\capstone_part2\weather_traffic.png
+2026-12-20 13:34:55,127 - INFO - 4294588619 - All three visualisations completed
+2026-12-20 13:36:32,850 - INFO - visualizations - Featured dataset loaded successfully
+2026-12-20 13:36:34,340 - INFO - visualizations - Figure saved successfully: C:\Users\vinit\OneDrive\Documents\GitHub\smart-city-traffic-intelligence\capstone_part2\hourly_traffic.png
+2026-12-20 13:36:34,950 - INFO - visualizations - Figure saved successfully: C:\Users\vinit\OneDrive\Documents\GitHub\smart-city-traffic-intelligence\capstone_part2\weekday_weekend.png
+2026-12-20 13:36:35,874 - INFO - visualizations - Figure saved successfully: C:\Users\vinit\OneDrive\Documents\GitHub\smart-city-traffic-intelligence\capstone_part2\weather_traffic.png
+2026-12-20 13:36:35,875 - INFO - visualizations - All three visualisations completed
