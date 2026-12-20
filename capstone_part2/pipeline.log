@@ -1,0 +1,117 @@
+2026-12-20 12:29:46,360 - INFO - 1569455653 - Traffic pipeline started
+2026-12-20 12:29:46,368 - INFO - 1381055684 - Starting data loading process
+2026-12-20 12:29:46,597 - INFO - 1381055684 - Dataset loaded successfully: 48204 rows and 9 columns
+2026-12-20 12:29:46,599 - INFO - 3672447095 - Starting schema validation
+2026-12-20 12:29:46,602 - INFO - 3672447095 - Schema validation successful. All required columns are present.
+2026-12-20 12:29:46,603 - INFO - 1569455653 - Data loading and validation completed
+2026-12-20 12:32:12,959 - INFO - 1822805214 - Traffic pipeline started
+2026-12-20 12:32:12,968 - INFO - 1381055684 - Starting data loading process
+2026-12-20 12:32:13,134 - INFO - 1381055684 - Dataset loaded successfully: 48204 rows and 9 columns
+2026-12-20 12:32:13,136 - INFO - 3672447095 - Starting schema validation
+2026-12-20 12:32:13,140 - INFO - 3672447095 - Schema validation successful. All required columns are present.
+2026-12-20 12:32:13,144 - INFO - 1822805214 - Data loading and validation completed
+2026-12-20 12:41:55,820 - INFO - pipeline - Traffic pipeline started
+2026-12-20 12:41:55,820 - INFO - pipeline - Starting data loading process
+2026-12-20 12:41:56,011 - INFO - pipeline - Dataset loaded successfully: 48204 rows and 9 columns
+2026-12-20 12:41:56,011 - INFO - pipeline - Starting schema validation
+2026-12-20 12:41:56,013 - INFO - pipeline - Schema validation successful. All required columns are present.
+2026-12-20 12:41:56,013 - INFO - pipeline - Data loading and validation completed
+2026-12-20 12:46:01,947 - ERROR - manager - No such comm target registered: jupyter.widget.control
+2026-12-20 12:46:01,980 - WARNING - base_comm - No such comm: f2914a79-9b88-49d4-8990-00c04f25daa0
+2026-12-20 13:00:04,516 - INFO - 1381055684 - Starting data loading process
+2026-12-20 13:00:04,797 - INFO - 1381055684 - Dataset loaded successfully: 48204 rows and 9 columns
+2026-12-20 13:00:04,798 - INFO - 3672447095 - Starting schema validation
+2026-12-20 13:00:04,813 - INFO - 3672447095 - Schema validation successful. All required columns are present.
+2026-12-20 13:00:04,814 - INFO - 2472599514 - Starting categorical data standardisation
+2026-12-20 13:00:04,927 - INFO - 2472599514 - No formatting changes required in holiday
+2026-12-20 13:00:04,955 - INFO - 2472599514 - No formatting changes required in weather_main
+2026-12-20 13:00:05,004 - WARNING - 2472599514 - 1730 rows modified in weather_description due to inconsistent formatting
+2026-12-20 13:00:05,005 - INFO - 2472599514 - Categorical standardisation completed
+2026-12-20 13:00:05,006 - INFO - 3056444750 - Checking for missing values
+2026-12-20 13:00:05,035 - INFO - 3056444750 - No missing values found in holiday
+2026-12-20 13:00:05,039 - INFO - 3056444750 - No missing values found in weather_main
+2026-12-20 13:00:05,047 - INFO - 3056444750 - No missing values found in weather_description
+2026-12-20 13:00:05,064 - INFO - 3056444750 - Remaining missing values: 0
+2026-12-20 13:00:05,066 - INFO - 445298049 - Starting date and time validation
+2026-12-20 13:00:05,147 - INFO - 445298049 - All date and time values are valid
+2026-12-20 13:00:05,161 - INFO - 445298049 - Date and time validation completed
+2026-12-20 13:00:05,163 - INFO - 1520458015 - Starting duplicate record validation
+2026-12-20 13:00:05,270 - WARNING - 1520458015 - 17 duplicate rows removed due to identical records
+2026-12-20 13:00:05,271 - INFO - 1520458015 - Dataset shape after duplicate removal: 48187 rows and 9 columns
+2026-12-20 13:00:05,273 - INFO - 1683700120 - Starting outlier detection
+2026-12-20 13:00:05,316 - WARNING - 1683700120 - 10 invalid or missing values in temp imputed using monthly median with overall median fallback
+2026-12-20 13:00:05,332 - WARNING - 1683700120 - 1 invalid or missing values in rain_1h imputed using monthly median with overall median fallback
+2026-12-20 13:00:05,334 - INFO - 1683700120 - No outliers detected in snow_1h
+2026-12-20 13:00:05,338 - INFO - 1683700120 - No outliers detected in clouds_all
+2026-12-20 13:00:05,344 - INFO - 1683700120 - Outlier treatment completed
+2026-12-20 13:00:05,346 - INFO - 2494371145 - Starting traffic volume validation
+2026-12-20 13:00:05,364 - INFO - 2494371145 - All traffic volume values are valid
+2026-12-20 13:00:05,367 - INFO - 2494371145 - Traffic volume validation completed
+2026-12-20 13:02:36,286 - INFO - 2233448116 - Cleaned dataset saved successfully to C:\Users\vinit\OneDrive\Documents\GitHub\smart-city-traffic-intelligence\capstone_part2\cleaned_traffic.csv
+2026-12-20 13:02:36,289 - INFO - 2233448116 - Final cleaned dataset: 48187 rows and 9 columns
+2026-12-20 13:04:33,752 - INFO - 229991987 - Traffic data pipeline started
+2026-12-20 13:04:33,761 - INFO - 1381055684 - Starting data loading process
+2026-12-20 13:04:33,985 - INFO - 1381055684 - Dataset loaded successfully: 48204 rows and 9 columns
+2026-12-20 13:04:33,987 - INFO - 3672447095 - Starting schema validation
+2026-12-20 13:04:33,992 - INFO - 3672447095 - Schema validation successful. All required columns are present.
+2026-12-20 13:04:34,000 - INFO - 2472599514 - Starting categorical data standardisation
+2026-12-20 13:04:34,043 - INFO - 2472599514 - No formatting changes required in holiday
+2026-12-20 13:04:34,071 - INFO - 2472599514 - No formatting changes required in weather_main
+2026-12-20 13:04:34,123 - WARNING - 2472599514 - 1730 rows modified in weather_description due to inconsistent formatting
+2026-12-20 13:04:34,125 - INFO - 2472599514 - Categorical standardisation completed
+2026-12-20 13:04:34,126 - INFO - 3056444750 - Checking for missing values
+2026-12-20 13:04:34,140 - INFO - 3056444750 - No missing values found in holiday
+2026-12-20 13:04:34,144 - INFO - 3056444750 - No missing values found in weather_main
+2026-12-20 13:04:34,148 - INFO - 3056444750 - No missing values found in weather_description
+2026-12-20 13:04:34,156 - INFO - 3056444750 - Remaining missing values: 0
+2026-12-20 13:04:34,157 - INFO - 445298049 - Starting date and time validation
+2026-12-20 13:04:34,229 - INFO - 445298049 - All date and time values are valid
+2026-12-20 13:04:34,241 - INFO - 445298049 - Date and time validation completed
+2026-12-20 13:04:34,243 - INFO - 1520458015 - Starting duplicate record validation
+2026-12-20 13:04:34,553 - WARNING - 1520458015 - 17 duplicate rows removed due to identical records
+2026-12-20 13:04:34,555 - INFO - 1520458015 - Dataset shape after duplicate removal: 48187 rows and 9 columns
+2026-12-20 13:04:34,560 - INFO - 1683700120 - Starting outlier detection
+2026-12-20 13:04:34,632 - WARNING - 1683700120 - 10 invalid or missing values in temp imputed using monthly median with overall median fallback
+2026-12-20 13:04:34,665 - WARNING - 1683700120 - 1 invalid or missing values in rain_1h imputed using monthly median with overall median fallback
+2026-12-20 13:04:34,674 - INFO - 1683700120 - No outliers detected in snow_1h
+2026-12-20 13:04:34,708 - INFO - 1683700120 - No outliers detected in clouds_all
+2026-12-20 13:04:34,709 - INFO - 1683700120 - Outlier treatment completed
+2026-12-20 13:04:34,712 - INFO - 2494371145 - Starting traffic volume validation
+2026-12-20 13:04:34,721 - INFO - 2494371145 - All traffic volume values are valid
+2026-12-20 13:04:34,722 - INFO - 2494371145 - Traffic volume validation completed
+2026-12-20 13:04:35,327 - INFO - 2233448116 - Cleaned dataset saved successfully to C:\Users\vinit\OneDrive\Documents\GitHub\smart-city-traffic-intelligence\capstone_part2\cleaned_traffic.csv
+2026-12-20 13:04:35,329 - INFO - 2233448116 - Final cleaned dataset: 48187 rows and 9 columns
+2026-12-20 13:04:35,331 - INFO - 229991987 - Traffic data pipeline completed successfully
+2026-12-20 13:07:20,919 - INFO - pipeline - Traffic data pipeline started
+2026-12-20 13:07:20,920 - INFO - pipeline - Starting data loading process
+2026-12-20 13:07:21,084 - INFO - pipeline - Dataset loaded successfully: 48204 rows and 9 columns
+2026-12-20 13:07:21,084 - INFO - pipeline - Starting schema validation
+2026-12-20 13:07:21,085 - INFO - pipeline - Schema validation successful. All required columns are present.
+2026-12-20 13:07:21,085 - INFO - pipeline - Starting categorical data standardisation
+2026-12-20 13:07:21,124 - INFO - pipeline - No formatting changes required in holiday
+2026-12-20 13:07:21,141 - INFO - pipeline - No formatting changes required in weather_main
+2026-12-20 13:07:21,173 - WARNING - pipeline - 1730 rows modified in weather_description due to inconsistent formatting
+2026-12-20 13:07:21,173 - INFO - pipeline - Categorical standardisation completed
+2026-12-20 13:07:21,174 - INFO - pipeline - Checking for missing values
+2026-12-20 13:07:21,179 - INFO - pipeline - No missing values found in holiday
+2026-12-20 13:07:21,181 - INFO - pipeline - No missing values found in weather_main
+2026-12-20 13:07:21,182 - INFO - pipeline - No missing values found in weather_description
+2026-12-20 13:07:21,186 - INFO - pipeline - Remaining missing values: 0
+2026-12-20 13:07:21,186 - INFO - pipeline - Starting date and time validation
+2026-12-20 13:07:21,234 - INFO - pipeline - All date and time values are valid
+2026-12-20 13:07:21,237 - INFO - pipeline - Date and time validation completed
+2026-12-20 13:07:21,237 - INFO - pipeline - Starting duplicate record validation
+2026-12-20 13:07:21,316 - WARNING - pipeline - 17 duplicate rows removed due to identical records
+2026-12-20 13:07:21,316 - INFO - pipeline - Dataset shape after duplicate removal: 48187 rows and 9 columns
+2026-12-20 13:07:21,317 - INFO - pipeline - Starting outlier detection
+2026-12-20 13:07:21,337 - WARNING - pipeline - 10 invalid or missing values in temp imputed using monthly median with overall median fallback
+2026-12-20 13:07:21,349 - WARNING - pipeline - 1 invalid or missing values in rain_1h imputed using monthly median with overall median fallback
+2026-12-20 13:07:21,351 - INFO - pipeline - No outliers detected in snow_1h
+2026-12-20 13:07:21,352 - INFO - pipeline - No outliers detected in clouds_all
+2026-12-20 13:07:21,352 - INFO - pipeline - Outlier treatment completed
+2026-12-20 13:07:21,352 - INFO - pipeline - Starting traffic volume validation
+2026-12-20 13:07:21,354 - INFO - pipeline - All traffic volume values are valid
+2026-12-20 13:07:21,354 - INFO - pipeline - Traffic volume validation completed
+2026-12-20 13:07:21,657 - INFO - pipeline - Cleaned dataset saved successfully to C:\Users\vinit\OneDrive\Documents\GitHub\smart-city-traffic-intelligence\capstone_part2\cleaned_traffic.csv
+2026-12-20 13:07:21,658 - INFO - pipeline - Final cleaned dataset: 48187 rows and 9 columns
+2026-12-20 13:07:21,660 - INFO - pipeline - Traffic data pipeline completed successfully
